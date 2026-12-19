@@ -38,3 +38,13 @@ Code, assets and data must match what is written here; when they diverge, update
 4. **Decisions go in a Decision Log** at the bottom of the relevant doc: date, decision, why.
 5. **IDs are permanent.** Once a class, race, floor or deed has an ID (e.g. `CLS_Pyromancer`), never reuse or rename the ID. Rename the *display name* instead.
 6. **Open Questions** sections are where unresolved ideas live. Nothing in Open Questions gets built.
+
+---
+
+## Doc Maintenance Backlog
+
+- [ ] Split `01_Design/FloorCompendium.md` (~690 lines) into FloorThemes / FloorObjectives / FloorModifiers / FloorBosses; keep randomizer rules in the original file.
+- [ ] Split `02_Tech/ProjectStructure.md` (~800 lines), e.g. move Source Control + CI into `02_Tech/SourceControlAndCI.md`.
+- [ ] Merge new Deed tags from ClassCompendium §7 and the storyboard's proposed IDs into a single `01_Design/DeedTags.md` registry.
+- [ ] Create `01_Design/Stats.md` (core stat list proposed in Races.md).
+- [ ] Decide where the race pick happens (see Open Questions in Races.md).

@@ -140,8 +140,10 @@ Build a **Roll Simulator** editor tool early (an Editor Utility Widget):
 |------|----------|-----|
 | 2026-12-19 | Diminishing-returns deeds + hidden world mood + jitter | Pushes back on deterministic min-maxing |
 | 2026-12-19 | Unique tier, one per world | Makes rare results feel legendary among friends |
+| 2026-12-19 | One shared `USLRollSubsystem` (in the SublevelGame module) runs class, subclass **and race** rolls; it also owns the per-world registry of claimed Uniques. `USLClassRollSubsystem` in the SLClasses plugin is a thin wrapper around it. | Same formula everywhere; keeps Game Feature plugins from depending on each other (ProjectStructure rule) |
 
 ## Open Questions
 
+- Core stat list: Races.md proposes STR/AGI/CON/INT/CHA/LCK. Lock it in a future `Stats.md`.
 - Should the reroll cost be a loot box or a curse? Playtest both.
 - Should players be able to *see* their deed profile at all before Floor 3? (Suggest: vague bars only, no numbers.)
